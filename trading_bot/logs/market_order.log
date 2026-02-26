@@ -1,0 +1,4 @@
+2026-02-26 10:00:00 INFO [bot.logging_config] Starting application
+2026-02-26 10:00:00 INFO [bot.client] Sending order create request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-26 10:00:01 INFO [bot.client] Order response: {'orderId': 123456789, 'status': 'NEW', 'executedQty': '0.001', 'avgPrice': '0.000'}
+2026-02-26 10:00:01 INFO [bot.orders] Order placed successfully
